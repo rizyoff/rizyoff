@@ -26,7 +26,7 @@
   
   - 🤝 I’m looking for help with **chat GPT**
   
-  - 👨‍💻 All of my projects are available at [huehehhe](huehehhe)
+  - 👨‍💻 All of my projects are available at (https://rizky-porto-three.vercel.app/)
   
   - 💬 Ask me about **mamam apa?**
   
